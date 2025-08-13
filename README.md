@@ -1,76 +1,148 @@
-# Pandas Exercises
+# MyFrancha USA - 미국 프랜차이즈 정보 플랫폼
 
-Fed up with a ton of tutorials but no easy way to find exercises I decided to create a repo just with exercises to practice pandas.
-Don't get me wrong, tutorials are great resources, but to learn is to do. So unless you practice you won't learn.
+미국 프랜차이즈 브랜드 정보와 FDD(Franchise Disclosure Document) 보고서를 제공하는 전문 웹사이트입니다.
 
-There will be three different types of files:  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Exercise instructions  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Solutions without code  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Solutions with code and comments
+## 🌟 주요 기능
 
-My suggestion is that you learn a topic in a tutorial, video or documentation and then do the first exercises.
-Learn one more topic and do more exercises. If you are stuck, don't go directly to the solution with code files. Check the solutions only and try to get the correct answer.
+### 📊 프랜차이즈 정보 제공
+- 7,000+ 미국 프랜차이즈 브랜드 정보
+- 점포 수, 창업 비용, 프랜차이즈 수수료 등 상세 데이터
+- 실시간 업데이트되는 브랜드 현황
 
-Suggestions and collaborations are more than welcome.🙂 Please open an issue or make a PR indicating the exercise and your problem/solution.
+### 📋 FDD 보고서 시스템
+- 20,000+ FDD 보고서 데이터베이스
+- 재무 성과 분석 및 점포 운영 현황
+- 투명한 계약 조건 정보 제공
 
-# Lessons
+### 🛠️ 창업 지원 도구
+- **상권 분석**: 인구 밀도, 경쟁 현황, 유동인구 분석
+- **수익 계산기**: 초기 투자비용 및 예상 수익 계산
+- **브랜드 비교**: 여러 프랜차이즈 조건 비교 분석
 
-|				                                  |				                                   |                   |
-|:-----------------------------------------------:|:----------------------------------------------:|:-----------------:|
-|[Getting and knowing](#getting-and-knowing)      | [Merge](#merge)                                |[Time Series](#time-series)|
-|[Filtering and Sorting](#filtering-and-sorting)  | [Stats](#stats)                                |[Deleting](#deleting)       |
-|[Grouping](#grouping)							  | [Visualization](#visualization)                |Indexing           |
-|[Apply](#apply)							      | [Creating Series and DataFrames](#creating-series-and-dataframes) 		            |Exporting|
+### 💬 전문 상담 서비스
+- 미국 프랜차이즈 전문가 1:1 상담
+- 맞춤형 창업 솔루션 제공
+- 업종별 전문 컨설팅
 
-### [Getting and knowing](https://github.com/guipsamora/pandas_exercises/tree/master/01_Getting_%26_Knowing_Your_Data)  
-[Chipotle](https://github.com/guipsamora/pandas_exercises/tree/master/01_Getting_%26_Knowing_Your_Data/Chipotle)  
-[Occupation](https://github.com/guipsamora/pandas_exercises/tree/master/01_Getting_%26_Knowing_Your_Data/Occupation)  
-[World Food Facts](https://github.com/guipsamora/pandas_exercises/tree/master/01_Getting_%26_Knowing_Your_Data/World%20Food%20Facts)
+## 🎨 디자인 특징
 
-### [Filtering and Sorting](https://github.com/guipsamora/pandas_exercises/tree/master/02_Filtering_%26_Sorting)
-[Chipotle](https://github.com/guipsamora/pandas_exercises/tree/master/02_Filtering_%26_Sorting/Chipotle)  
-[Euro12](https://github.com/guipsamora/pandas_exercises/tree/master/02_Filtering_%26_Sorting/Euro12)  
-[Fictional Army](https://github.com/guipsamora/pandas_exercises/tree/master/02_Filtering_%26_Sorting/Fictional%20Army)
+- **현대적인 UI/UX**: 깔끔하고 직관적인 인터페이스
+- **반응형 디자인**: 모바일, 태블릿, 데스크톱 완벽 지원
+- **부드러운 애니메이션**: 스크롤 기반 인터랙션
+- **접근성 고려**: 사용자 친화적인 네비게이션
 
-### [Grouping](https://github.com/guipsamora/pandas_exercises/tree/master/03_Grouping)
-[Alcohol Consumption](https://github.com/guipsamora/pandas_exercises/tree/master/03_Grouping/Alcohol_Consumption)  
-[Occupation](https://github.com/guipsamora/pandas_exercises/tree/master/03_Grouping/Occupation)  
-[Regiment](https://github.com/guipsamora/pandas_exercises/tree/master/03_Grouping/Regiment)
+## 🚀 기술 스택
 
-### [Apply](https://github.com/guipsamora/pandas_exercises/tree/master/04_Apply)
-[Students Alcohol Consumption](https://github.com/guipsamora/pandas_exercises/tree/master/04_Apply/Students_Alcohol_Consumption)  
-[US_Crime_Rates](https://github.com/guipsamora/pandas_exercises/tree/master/04_Apply/US_Crime_Rates)     
+- **Frontend**: HTML5, CSS3, JavaScript (ES6+)
+- **스타일링**: CSS Grid, Flexbox, CSS Variables
+- **폰트**: Noto Sans KR, Inter
+- **아이콘**: Font Awesome 6.0
+- **애니메이션**: CSS Transitions, Intersection Observer API
 
-### [Merge](https://github.com/guipsamora/pandas_exercises/tree/master/05_Merge)
-[Auto_MPG](https://github.com/guipsamora/pandas_exercises/tree/master/05_Merge/Auto_MPG)  
-[Fictitious Names](https://github.com/guipsamora/pandas_exercises/tree/master/05_Merge/Fictitous%20Names)  
-[House Market](https://github.com/guipsamora/pandas_exercises/tree/master/05_Merge/Housing%20Market)  
+## 📱 반응형 브레이크포인트
 
-### [Stats](https://github.com/guipsamora/pandas_exercises/tree/master/06_Stats)
-[US_Baby_Names](https://github.com/guipsamora/pandas_exercises/tree/master/06_Stats/US_Baby_Names)  
-[Wind_Stats](https://github.com/guipsamora/pandas_exercises/tree/master/06_Stats/Wind_Stats)
+- **Desktop**: 1200px 이상
+- **Tablet**: 768px - 1199px
+- **Mobile**: 767px 이하
 
-### [Visualization](https://github.com/guipsamora/pandas_exercises/tree/master/07_Visualization)
-[Chipotle](https://github.com/guipsamora/pandas_exercises/tree/master/07_Visualization/Chipotle)  
-[Titanic Disaster](https://github.com/guipsamora/pandas_exercises/tree/master/07_Visualization/Titanic_Desaster)  
-[Scores](https://github.com/guipsamora/pandas_exercises/tree/master/07_Visualization/Scores)  
-[Online Retail](https://github.com/guipsamora/pandas_exercises/tree/master/07_Visualization/Online_Retail)  
-[Tips](https://github.com/guipsamora/pandas_exercises/tree/master/07_Visualization/Tips)  
+## 🎯 타겟 사용자
 
-### [Creating Series and DataFrames](https://github.com/guipsamora/pandas_exercises/tree/master/08_Creating_Series_and_DataFrames)  
-[Pokemon](https://github.com/guipsamora/pandas_exercises/tree/master/08_Creating_Series_and_DataFrames/Pokemon)  
+1. **예비 창업자**: 미국 프랜차이즈 창업을 고려하는 개인/기업
+2. **투자자**: 프랜차이즈 투자 기회를 찾는 투자자
+3. **컨설턴트**: 창업 컨설팅 전문가
+4. **연구자**: 프랜차이즈 시장 분석 연구자
 
-### [Time Series](https://github.com/guipsamora/pandas_exercises/tree/master/09_Time_Series)  
-[Apple_Stock](https://github.com/guipsamora/pandas_exercises/tree/master/09_Time_Series/Apple_Stock)  
-[Getting_Financial_Data](https://github.com/guipsamora/pandas_exercises/tree/master/09_Time_Series/Getting_Financial_Data)  
-[Investor_Flow_of_Funds_US](https://github.com/guipsamora/pandas_exercises/tree/master/09_Time_Series/Getting_Financial_Data)  
+## 🔧 설치 및 실행
 
-### [Deleting](https://github.com/guipsamora/pandas_exercises/tree/master/10_Deleting)  
-[Iris](https://github.com/guipsamora/pandas_exercises/tree/master/10_Deleting/Iris)  
-[Wine](https://github.com/guipsamora/pandas_exercises/tree/master/10_Deleting/Wine)  
+1. 프로젝트 클론
+```bash
+git clone [repository-url]
+cd myfranche-usa
+```
 
-# Video Solutions
+2. 웹 서버로 실행
+```bash
+# Python을 사용하는 경우
+python -m http.server 8000
 
-Video tutorials of data scientists working through the above exercises:
+# Node.js를 사용하는 경우
+npx serve .
 
-[Data Talks - Pandas Learning By Doing](https://www.youtube.com/watch?v=pu3IpU937xs&list=PLgJhDSE2ZLxaY_DigHeiIDC1cD09rXgJv)
+# 또는 Live Server 확장 프로그램 사용
+```
+
+3. 브라우저에서 접속
+```
+http://localhost:8000
+```
+
+## 📁 프로젝트 구조
+
+```
+myfranche-usa/
+├── index.html          # 메인 HTML 파일
+├── styles.css          # 스타일시트
+├── script.js           # JavaScript 기능
+└── README.md          # 프로젝트 문서
+```
+
+## 🎪 주요 섹션
+
+### 1. Hero Section
+- 임팩트 있는 메인 메시지
+- 핵심 통계 정보 표시
+- CTA 버튼으로 사용자 유도
+
+### 2. Featured Brands
+- 인기 프랜차이즈 브랜드 카드
+- 호버 효과와 상세 정보
+- 브랜드별 핵심 데이터 표시
+
+### 3. FDD Reports
+- FDD 보고서 검색 기능
+- 최신 보고서 목록
+- 재무/운영 정보 하이라이트
+
+### 4. Analysis Tools
+- 상권 분석, 수익 계산기, 브랜드 비교
+- 각 도구별 설명과 CTA
+- 사용자 친화적인 아이콘
+
+### 5. Contact Form
+- 전문 상담 신청 양식
+- 실시간 유효성 검사
+- 연락처 정보 표시
+
+## 🎨 컬러 팔레트
+
+- **Primary**: #2c5aa0 (Deep Blue)
+- **Secondary**: #ffd700 (Gold)
+- **Gradient**: #667eea → #764ba2 (Blue Purple)
+- **Background**: #f8f9fa (Light Gray)
+- **Text**: #333 (Dark Gray)
+
+## 📊 성능 최적화
+
+- **이미지 최적화**: WebP 형식 및 적절한 크기 사용
+- **CSS 최적화**: 불필요한 코드 제거 및 압축
+- **JavaScript 최적화**: 이벤트 위임 및 디바운싱 적용
+- **로딩 성능**: 지연 로딩 및 Progressive Enhancement
+
+## 🔮 향후 계획
+
+1. **데이터베이스 연동**: 실제 프랜차이즈 데이터 API 연결
+2. **사용자 계정**: 회원가입/로그인 기능 추가
+3. **즐겨찾기**: 관심 브랜드 저장 기능
+4. **알림 시스템**: 새로운 FDD 보고서 알림
+5. **다국어 지원**: 영어 버전 추가
+6. **PWA 구현**: 모바일 앱 경험 제공
+
+## 📞 문의사항
+
+- **이메일**: info@myfrancha-usa.com
+- **전화**: 02-1234-5678
+- **운영시간**: 평일 09:00 - 18:00
+
+---
+
+© 2024 MyFrancha USA. All rights reserved.
