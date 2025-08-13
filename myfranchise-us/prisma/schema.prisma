@@ -1,0 +1,104 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Franchise {
+  id                String              @id @default(cuid())
+  slug              String              @unique
+  name              String              @unique
+  sector            String
+  subSector         String?
+  foundedYear       Int?
+  franchisingSince  Int?
+  headquartersCity  String?
+  headquartersState String?
+  website           String?
+  phone             String?
+  description       String?
+  createdAt         DateTime            @default(now())
+  updatedAt         DateTime            @updatedAt
+
+  stats             FranchiseYearStat[]
+  locations         FranchiseLocation[]
+  sources           Source[]
+}
+
+model FranchiseYearStat {
+  id                         String   @id @default(cuid())
+  franchiseId                String
+  year                       Int
+  unitsTotal                 Int?
+  unitsFranchised            Int?
+  unitsCompanyOwned          Int?
+  openings                   Int?
+  closures                   Int?
+  initialInvestmentLowUsd    Int?
+  initialInvestmentHighUsd   Int?
+  franchiseFeeLowUsd         Int?
+  franchiseFeeHighUsd        Int?
+  royaltyFeePercent          Float?
+  adFeePercent               Float?
+  otherFeeNotes              String?
+  avgRevenueUsd              Int?
+  avgProfitMarginPercent     Float?
+  item19Provided             Boolean?
+  employeeCountAvg           Int?
+  territorySizeDescription   String?
+  trainingHoursPreOpening    Int?
+  trainingHoursOngoing       Int?
+  contractTermYears          Int?
+  renewalFeeUsd              Int?
+  netWorthRequirementUsd     Int?
+  liquidCapitalRequirementUsd Int?
+  vetFranDiscountPercent     Float?
+
+  createdAt                  DateTime @default(now())
+
+  franchise                  Franchise @relation(fields: [franchiseId], references: [id], onDelete: Cascade)
+
+  @@unique([franchiseId, year])
+}
+
+model FranchiseLocation {
+  id           String   @id @default(cuid())
+  franchiseId  String
+  address      String?
+  city         String?
+  state        String?
+  zip          String?
+  latitude     Float?
+  longitude    Float?
+  openedYear   Int?
+  closedYear   Int?
+
+  franchise    Franchise @relation(fields: [franchiseId], references: [id], onDelete: Cascade)
+}
+
+model Source {
+  id           String   @id @default(cuid())
+  franchiseId  String
+  title        String
+  url          String
+  type         SourceType
+  year         Int?
+  notes        String?
+  createdAt    DateTime @default(now())
+
+  franchise    Franchise @relation(fields: [franchiseId], references: [id], onDelete: Cascade)
+}
+
+enum SourceType {
+  FDD
+  WEBSITE
+  NEWS
+  OTHER
+}
